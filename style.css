@@ -1,0 +1,32 @@
+button{
+    background-color: #325c56; 
+    
+    border: 1px;
+    color: rgb(255, 255, 255);
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    align-items: center;
+    
+}
+
+table{
+    border: 3px solid rgb(40, 161, 24);
+    border-collapse: collapse;
+    width: 50%;
+    margin: auto;
+}
+
+td{
+    border: 1px solid rgb(40, 161, 24);
+    text-align: center;
+    padding: 25px;
+}
+img{
+    width: 50px;
+    height: 50px;
+}
+
+
